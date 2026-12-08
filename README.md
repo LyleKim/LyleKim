@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=3693D1FF&section=header&reversal=false&text=Kim+Joonseok&textBg=false&fontSize=60&fontAlign=50&fontAlignY=35&animation=fadeIn&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60&fontColor=FFFFFF" />
 </p>
 
-<div align="center"> ☁️ Cloud/Infra Engineering ☁️ </div>
+<div align="center"> ☁️ Cloud/Network Engineering ☁️ </div>
 
 
 ## Introduce
